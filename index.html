@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My GitHub Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+        }
+        header nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        header nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        section:nth-child(even) {
+            background: #f5f5f5;
+        }
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        a.button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        @media (max-width: 600px) {
+            header nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Welcome to My Website</h1>
+        <p>Hosted on GitHub Pages – ready to use and easy to edit!</p>
+        <a href="#about" class="button">Learn More</a>
+    </section>
+
+    <section id="about">
+        <h2>About This Site</h2>
+        <p>This is a multi-section template. You can customize content, colors, and styles easily.</p>
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <p>Describe your services, projects, or offerings here.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Provide your contact info, social links, or a simple form here.</p>
+    </section>
+
+    <footer>
+        &copy; 2025 My GitHub Website. All rights reserved.
+    </footer>
+
+</body>
+</html>
